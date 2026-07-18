@@ -4,7 +4,7 @@ Movie Lookup App is a polished React movie discovery experience for finding film
 
 [View the live demo](https://mike-gaingob.github.io/react-movie-lookup/)
 
-<img src="public/siteshowcase1.png" alt="CINESTREAM landing page with the main search interface" width="100%">
+<img src="public/siteshowcase1.webp" alt="CINESTREAM landing page with the main search interface" width="100%">
 
 ## Overview
 
@@ -18,13 +18,13 @@ It also includes a featured movie section that helps users start browsing from c
 
 After the main search area, the landing page moves into a curated carousel. It gives the app a browseable starting point and shows off featured titles with poster art and short mood labels.
 
-<img src="public/siteshowcase2.png" alt="Featured movie carousel section" width="100%">
+<img src="public/siteshowcase2.webp" alt="Featured movie carousel section" width="100%">
 
 ### Search Results
 
 Search results are presented as focused movie cards, with a right-side suggestion panel for quick follow-up searches.
 
-<img src="public/siteshowcase3.png" alt="Search results for Blade Runner 2049" width="100%">
+<img src="public/siteshowcase3.webp" alt="Search results for Blade Runner 2049" width="100%">
 
 ## Features
 
